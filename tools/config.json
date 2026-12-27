@@ -1,0 +1,33 @@
+{
+ "n": 4863,
+ "name": "Handmade Footwear Guide",
+ "function": "Interactive handmade footwear guide with educational guidance, myths and truths and FAQs",
+ "palette": "#fffffc",
+ "layout": "vitrine",
+ "port": 48630,
+ "defaults": [
+  16.0,
+  4.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  12.0,
+  1.5,
+  12.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (handmade shoe projects)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 82 V44 q20 4 30 18 q22 6 46 10 v10 Z\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M22 94 h76 M36 56 l10 8 M48 62 l10 8\" stroke=\"#fffffc\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
